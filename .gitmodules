@@ -17,6 +17,9 @@
 [submodule "regmed"]
 	path = regmed
 	url = https://github.com/cran/regmed
+[submodule "slate"]
+	path = slate
+	url = https://github.com/cran/slate
 [submodule "smartDesign"]
 	path = smartDesign
 	url = https://github.com/cran/smartDesign
